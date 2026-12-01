@@ -3,7 +3,7 @@ from importlib import import_module
 import pytest
 
 
-Solution = import_module("Hometask_7.№4").Solution
+is_bipartite = import_module("Hometask_7.№4").is_bipartite
 
 
 @pytest.mark.parametrize(("graph", "expected"), [
@@ -21,4 +21,4 @@ Solution = import_module("Hometask_7.№4").Solution
     ([[1, 2], [0, 2], [0, 1, 3], [2]], False),
 ])
 def test_is_bipartite(graph, expected):
-    assert Solution().isBipartite(graph) is expected
+    assert is_bipartite(graph) is expected
